@@ -93,6 +93,8 @@ Typing indicator
 License
 
 This project is open source and available under the MIT License.
+<img width="437" height="491" alt="image" src="https://github.com/user-attachments/assets/a0a347d7-becd-423a-9503-b603cec9fe27" />
+
 
 Author
 
